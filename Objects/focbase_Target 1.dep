@@ -1,0 +1,2338 @@
+Dependencies for Project 'focbase', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 6220000::V6.22::ARMCLANG
+F (.\src\hal_entry.c)(0x689AADCD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/hal_entry.o -MMD)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (bsp\drv_led.h)(0x6892F6F5)
+I (bsp\drv_uart_cb.h)(0x6892E386)
+I (bsp\drv_uart.h)(0x6892E386)
+I (bsp\drv_systick.h)(0x6892F334)
+I (bsp\drv_key.h)(0x6892F334)
+I (bsp\drv_dac.h)(0x68930AF9)
+I (bsp\drv_pwm.h)(0x68943AF1)
+I (bsp\drv_pwm_cb.h)(0x68943AF1)
+I (bsp\drv_adc.h)(0x6894632F)
+I (bsp\drv_adc_cb.h)(0x689AAD02)
+I (motor\m_tick.h)(0x689AFCB6)
+I (bsp\drv_hall.h)(0x6895A40F)
+I (bsp\drv_hall_cb.h)(0x689AA9ED)
+I (motor\m_ctrl.h)(0x689AFB9C)
+I (motor\m_parameter.h)(0x689AFC4D)
+F (.\bsp\drv_io.c)(0x6891741E)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_io.o -MMD)
+I (bsp\drv_io.h)(0x6891741E)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_io.h)(0x6891741E)()
+F (.\bsp\drv_led.c)(0x6892F6F5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_led.o -MMD)
+I (bsp\drv_led.h)(0x6892F6F5)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_led.h)(0x6892F6F5)()
+F (.\bsp\drv_uart.c)(0x6892E386)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_uart.o -MMD)
+I (bsp\drv_uart.h)(0x6892E386)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_uart.h)(0x6892E386)()
+F (.\bsp\drv_uart_cb.c)(0x6892E386)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_uart_cb.o -MMD)
+I (bsp\drv_uart_cb.h)(0x6892E386)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (bsp\drv_uart.h)(0x6892E386)
+F (.\bsp\drv_uart_cb.h)(0x6892E386)()
+F (.\bsp\drv_key.c)(0x6892FB86)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_key.o -MMD)
+I (bsp\drv_key.h)(0x6892F334)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (bsp\drv_systick.h)(0x6892F334)
+F (.\bsp\drv_key.h)(0x6892F334)()
+F (.\bsp\drv_systick.c)(0x6892F334)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_systick.o -MMD)
+I (bsp\drv_systick.h)(0x6892F334)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_systick.h)(0x6892F334)()
+F (.\bsp\drv_dac.c)(0x68930AF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_dac.o -MMD)
+I (bsp\drv_dac.h)(0x68930AF9)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_dac.h)(0x68930AF9)()
+F (.\bsp\drv_pwm.c)(0x68943AF1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_pwm.o -MMD)
+I (bsp\drv_pwm.h)(0x68943AF1)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_pwm.h)(0x68943AF1)()
+F (.\bsp\drv_pwm_cb.c)(0x68944538)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_pwm_cb.o -MMD)
+I (bsp\drv_pwm_cb.h)(0x68943AF1)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_pwm_cb.h)(0x68943AF1)()
+F (.\bsp\drv_adc.c)(0x6894632F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_adc.o -MMD)
+I (bsp\drv_adc.h)(0x6894632F)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_adc.h)(0x6894632F)()
+F (.\bsp\drv_adc_cb.c)(0x689AB3FA)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_adc_cb.o -MMD)
+I (bsp\drv_adc_cb.h)(0x689AAD02)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (motor\m_foc.h)(0x689AA6C9)
+I (motor\math_trigonometric.h)(0x68970916)
+I (bsp\typedef_header.h)(0x68956D8B)
+I (motor\m_svpwm.h)(0x689AA6C9)
+I (motor\m_tick.h)(0x689AFCB6)
+F (.\bsp\drv_adc_cb.h)(0x689AAD02)()
+F (.\bsp\typedef_header.h)(0x68956D8B)()
+F (.\bsp\drv_hall.c)(0x6895A40F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_hall.o -MMD)
+I (bsp\drv_hall.h)(0x6895A40F)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_hall.h)(0x6895A40F)()
+F (.\bsp\drv_hall_cb.c)(0x689AFF38)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/drv_hall_cb.o -MMD)
+I (bsp\drv_hall_cb.h)(0x689AA9ED)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\bsp\drv_hall_cb.h)(0x689AA9ED)()
+F (.\motor\m_tick.c)(0x689AFCB6)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/m_tick.o -MMD)
+I (motor\m_tick.h)(0x689AFCB6)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (.\motor\m_tick.h)(0x689AFCB6)()
+F (.\motor\math_trigonometric.c)(0x6899AA86)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/math_trigonometric.o -MMD)
+I (motor\math_trigonometric.h)(0x68970916)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (bsp\typedef_header.h)(0x68956D8B)
+F (.\motor\math_trigonometric.h)(0x68970916)()
+F (.\motor\m_rotor_angle.c)(0x689AFFB1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/m_rotor_angle.o -MMD)
+I (motor\m_rotor_angle.h)(0x689AA9ED)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (motor\m_parameter.h)(0x689AFC4D)
+I (motor\math_trigonometric.h)(0x68970916)
+I (bsp\typedef_header.h)(0x68956D8B)
+I (bsp\drv_hall_cb.h)(0x689AA9ED)
+I (motor\m_foc.h)(0x689AA6C9)
+I (motor\m_ctrl.h)(0x689AFB9C)
+F (.\motor\m_rotor_angle.h)(0x689AA9ED)()
+F (.\motor\m_parameter.h)(0x689AFC4D)()
+F (.\motor\m_ctrl.h)(0x689AFB9C)()
+F (.\motor\m_ctrl.c)(0x689AFB9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/m_ctrl.o -MMD)
+I (motor\m_ctrl.h)(0x689AFB9C)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (motor\m_parameter.h)(0x689AFC4D)
+I (motor\m_tick.h)(0x689AFCB6)
+F (.\motor\m_svpwm.c)(0x689AAF62)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/m_svpwm.o -MMD)
+I (motor\m_svpwm.h)(0x689AA6C9)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (motor\m_parameter.h)(0x689AFC4D)
+I (motor\math_trigonometric.h)(0x68970916)
+I (bsp\typedef_header.h)(0x68956D8B)
+F (.\motor\m_svpwm.h)(0x689AA6C9)()
+F (.\motor\m_foc.h)(0x689AA6C9)()
+F (.\motor\m_foc.c)(0x689AA6C9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/m_foc.o -MMD)
+I (motor\m_foc.h)(0x689AA6C9)
+I (ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+I (motor\m_parameter.h)(0x689AFC4D)
+I (motor\math_trigonometric.h)(0x68970916)
+I (bsp\typedef_header.h)(0x68956D8B)
+I (motor\m_svpwm.h)(0x689AA6C9)
+I (motor\m_tick.h)(0x689AFCB6)
+I (motor\m_rotor_angle.h)(0x689AA9ED)
+I (bsp\drv_adc_cb.h)(0x689AAD02)
+I (motor\m_ctrl.h)(0x689AFB9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/startup.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/system.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_clocks.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_clocks.o -MMD)
+I (E:\FSPSmartConfigurator\focbase\ra\fsp\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_common.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_common.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_delay.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_delay.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (E:\FSPSmartConfigurator\focbase\ra\fsp\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_group_irq.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_group_irq.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_guard.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_guard.o -MMD)
+I (E:\FSPSmartConfigurator\focbase\ra\fsp\src\bsp\mcu\all\bsp_guard.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_io.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_io.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_irq.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_irq.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_macl.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_macl.o -MMD)
+I (E:\FSPSmartConfigurator\focbase\ra\fsp\src\bsp\mcu\all\bsp_macl.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_register_protection.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_register_protection.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_rom_registers.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_rom_registers.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_sbrk.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_sbrk.o -MMD)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_sdram.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_sdram.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/bsp/mcu/all/bsp_security.c)(0x66C6EC9C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/bsp_security.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/r_adc_b/r_adc_b.c)(0x66C6EC56)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/r_adc_b.o -MMD)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/r_dac/r_dac.c)(0x66C6EC56)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/r_dac.o -MMD)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/r_gpt/r_gpt.c)(0x66C6EC56)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/r_gpt.o -MMD)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_gpt_cfg.h)(0x689317EF)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/r_gpt_three_phase/r_gpt_three_phase.c)(0x66C6EC56)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/r_gpt_three_phase.o -MMD)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_gpt_three_phase_cfg.h)(0x689317EF)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_gpt_cfg.h)(0x689317EF)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/r_ioport/r_ioport.c)(0x66C6EC56)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/r_ioport.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+F (E:/FSPSmartConfigurator/focbase/ra/fsp/src/r_sci_b_uart/r_sci_b_uart.c)(0x66C6EC58)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/r_sci_b_uart.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (E:/FSPSmartConfigurator/focbase/ra_gen/common_data.c)(0x689077FC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/common_data.o -MMD)
+I (E:\FSPSmartConfigurator\focbase\ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+F (E:/FSPSmartConfigurator/focbase/ra_gen/hal_data.c)(0x689AB65F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/hal_data.o -MMD)
+I (E:\FSPSmartConfigurator\focbase\ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (E:\FSPSmartConfigurator\focbase\ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (E:/FSPSmartConfigurator/focbase/ra_gen/main.c)(0x68905567)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/main.o -MMD)
+I (E:\FSPSmartConfigurator\focbase\ra_gen\hal_data.h)(0x689597E5)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (E:\FSPSmartConfigurator\focbase\ra_gen\common_data.h)(0x68905567)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h)(0x68905566)
+I (ra\fsp\inc\instances\r_gpt.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_timer_api.h)(0x66C6EC58)
+I (ra\fsp\inc\instances\r_adc_b.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_adc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_elc_api.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_transfer_api.h)(0x66C6EC58)
+I (ra_cfg\fsp_cfg\r_adc_b_cfg.h)(0x68945BC2)
+I (ra\fsp\inc\instances\r_gpt_three_phase.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_three_phase_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_dac.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_dac_cfg.h)(0x68930601)
+I (ra\fsp\inc\api\r_dac_api.h)(0x66C6EC56)
+I (ra\fsp\inc\instances\r_sci_b_uart.h)(0x66C6EC58)
+I (ra\fsp\inc\api\r_uart_api.h)(0x66C6EC5A)
+I (ra_cfg\fsp_cfg\r_sci_b_uart_cfg.h)(0x68917D62)
+F (E:/FSPSmartConfigurator/focbase/ra_gen/pin_data.c)(0x689597E5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/pin_data.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
+I (ra\fsp\inc\instances\r_ioport.h)(0x66C6EC56)
+I (ra\fsp\inc\api\r_ioport_api.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\r_ioport_cfg.h)(0x68905567)
+F (E:/FSPSmartConfigurator/focbase/ra_gen/vector_data.c)(0x689AB65F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char-D__MICROLIB -gdwarf-4 -fno-function-sections -I ./bsp -I ./motor @via/rasc_armclang.via-I./RTE/_Target_1-I./ra/arm/CMSIS_6/CMSIS/Core/Include-I./ra/fsp/inc-I./ra/fsp/inc/api-I./ra/fsp/inc/instances-I./ra_cfg/fsp_cfg-I./ra_cfg/fsp_cfg/bsp-I./ra_gen-D__UVISION_VERSION="540" -D_RTE_-o ./objects/vector_data.o -MMD)
+I (ra\fsp\inc\api\bsp_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\fsp_version.h)(0x66C6EC56)
+I (ra_cfg\fsp_cfg\bsp\bsp_cfg.h)(0x68905567)
+I (ra_gen\bsp_clock_cfg.h)(0x68917D62)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h)(0x6892E174)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h)(0x68905567)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_override.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_mcu_info.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_elc.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\..\..\..\ra\fsp\src\bsp\mcu\ra6t2\bsp_feature_gen.h)(0x66C6EC9C)
+I (ra_cfg\fsp_cfg\bsp\board_cfg.h)(0x68905567)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_exceptions.h)(0x66C6EC9C)
+I (ra_gen\vector_data.h)(0x689AB65F)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\renesas.h)(0x66C6EC56)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h)(0x66C6E88C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\R7FA6T2BD.h)(0x66C6EC9C)
+I (ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h)(0x66C6E88C)
+I (ra\fsp\inc\api\..\..\src\bsp\cmsis\Device\RENESAS\Include\system.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_common.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\api\fsp_common_api.h)(0x66C6EC56)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_tfu.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_sdram.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_register_protection.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_io.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_group_irq.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_clocks.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_module_stop.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_security.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\fsp_features.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\inc\..\..\fsp\src\bsp\mcu\all\bsp_compiler_support.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_delay.h)(0x66C6EC9C)
+I (ra\fsp\inc\api\..\..\src\bsp\mcu\all\bsp_mcu_api.h)(0x66C6EC9C)
